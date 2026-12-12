@@ -1,0 +1,6 @@
+.env
+node_modules/
+public/
+storage/doctors/*
+!storage/doctors/.gitkeep
+.claude/
